@@ -17,7 +17,7 @@ class Football(Result):
         print(f"Футбольных поражений: {self.losses}")
 
     def total_points(self):
-        total = 3* self.victories + self.draws
+        total = 3 * self.victories + self.draws
         print(f"Общее количество очков: {total}")
 
 class Hockey(Result):
@@ -31,7 +31,8 @@ class Hockey(Result):
         print(f"Хоккейных поражений: {self.losses}")
 
     def total_points(self):
-        total = 3*self.victories + self.draws
+        #внес правку в формулу. Теперь: 2* ...
+        total = 2 * self.victories + self.draws
         print(f"Общее количество очков: {total}")
 
 football_team = Football(2,2,2)
